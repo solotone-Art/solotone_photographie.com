@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Photo Session | Solotone_photographie</title>
+  <meta name="description"
+    content="Book a family portrait, couple, birthday, model, lifestyle, outdoor, corporate or conference photography session with Solotone_photographie. See prices and the end-of-year discount instantly.">
+  <meta name="theme-color" content="#15130f">
+  <!-- Replace YOUR-DOMAIN.com with the live domain (also in robots.txt and sitemap.xml) -->
+  <link rel="canonical" href="https://YOUR-DOMAIN.com/booking.html">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Solotone_photographie">
+  <meta property="og:title" content="Book a Photo Session | Solotone_photographie">
+  <meta property="og:description"
+    content="Book a family portrait, couple, birthday, model, lifestyle, outdoor, corporate or conference photography session with Solotone_photographie. See prices and the end-of-year discount instantly.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/booking.html">
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/hero/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="page-booking">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner container">
+      <a class="brand" href="index.html" aria-label="Solotone_photographie, home">
+        <span class="brand__name">Solotone<span class="brand__rule">_</span>photographie</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden" data-nav-toggle-label>Open menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="index.html#about">About</a></li>
+          <li><a class="site-nav__link" href="index.html#services">Services</a></li>
+          <li><a class="site-nav__link" href="index.html#ishoot">ISHOOT</a></li>
+          <li><a class="site-nav__link" href="gallery.html">Gallery</a></li>
+          <li><a class="site-nav__link" href="index.html#frames">Frames</a></li>
+          <li><a class="site-nav__link site-nav__link--book" href="booking.html" aria-current="page">Booking</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page page--booking">
+    <section class="page-head" aria-labelledby="booking-title">
+      <div class="container">
+        <h1 class="display-1" id="booking-title">Book a session</h1>
+        <p class="lede">Choose your session, pick a date and send the request. We'll contact you to confirm the final
+          arrangements.</p>
+      </div>
+    </section>
+
+    <div class="promo-strip" data-promo hidden>
+      <div class="container promo-strip__inner">
+        <span class="sale-tag">−<span data-promo-number>35</span>%</span>
+        <p class="promo-strip__text"><strong data-promo-name>End-of-Year Special</strong> on family and couple
+          portraits. The sale price is applied automatically.</p>
+        <p class="promo-strip__timer" data-countdown-compact aria-live="off"></p>
+      </div>
+    </div>
+
+    <section class="section section--paper booking" aria-label="Booking form">
+      <div class="container booking__grid">
+        <form class="booking-form" id="booking-form" novalidate data-booking-form>
+          <p class="form-note">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an
+              asterisk</span> are required.</p>
+
+          <div class="form-alert" data-form-alert role="alert" hidden></div>
+
+          <fieldset class="fieldset">
+            <legend class="fieldset__legend">Your details</legend>
+
+            <div class="field">
+              <label for="fullName">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="80" required
+                aria-describedby="fullName-error">
+              <p class="field__error" id="fullName-error" data-error-for="fullName"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120"
+                  required aria-describedby="email-error">
+                <p class="field__error" id="email-error" data-error-for="email"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required
+                  aria-describedby="phone-hint phone-error">
+                <p class="field__hint" id="phone-hint">For example 0801 234 5678 or +234 801 234 5678</p>
+                <p class="field__error" id="phone-error" data-error-for="phone"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend class="fieldset__legend">Your session</legend>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="service">Service <span class="req" aria-hidden="true">*</span></label>
+                <select id="service" name="service" required aria-describedby="service-error" data-service-select>
+                  <option value="">Choose a service</option>
+                </select>
+                <p class="field__error" id="service-error" data-error-for="service"></p>
+              </div>
+              <div class="field">
+                <label for="package">Package <span class="req" aria-hidden="true">*</span></label>
+                <select id="package" name="package" required disabled aria-describedby="package-hint package-error"
+                  data-package-select>
+                  <option value="">Choose a service first</option>
+                </select>
+                <p class="field__hint" id="package-hint" data-package-hint></p>
+                <p class="field__error" id="package-error" data-error-for="package"></p>
+              </div>
+            </div>
+
+            <div class="promo-applied" data-promo-applied hidden>
+              <span class="sale-tag">−<span data-promo-number>35</span>%</span>
+              <p class="promo-applied__text"><strong><span data-promo-discount>35%</span> end-of-year discount
+                  applied</strong>
+                <span class="promo-applied__prices"><s class="price-was" data-applied-was></s> <span class="price-now"
+                    data-applied-now></span></span>
+              </p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="location">Location</label>
+                <select id="location" name="location">
+                  <option value="Studio">Studio</option>
+                  <option value="Outdoor">Outdoor</option>
+                  <option value="Client Location">Client location</option>
+                  <option value="Company Location">Company location</option>
+                  <option value="Event Venue">Event venue</option>
+                  <option value="To Be Discussed" selected>To be discussed</option>
+                </select>
+              </div>
+              <div class="field" data-people-field hidden>
+                <label for="people">Number of people</label>
+                <input id="people" name="people" type="number" inputmode="numeric" min="1" step="1"
+                  aria-describedby="people-error">
+                <p class="field__error" id="people-error" data-error-for="people"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend class="fieldset__legend">Date &amp; time</legend>
+            <div class="field-row">
+              <div class="field">
+                <label for="date">Preferred date <span class="req" aria-hidden="true">*</span></label>
+                <input id="date" name="date" type="date" required aria-describedby="date-hint date-error">
+                <p class="field__hint" id="date-hint" data-date-hint></p>
+                <p class="field__error" id="date-error" data-error-for="date"></p>
+              </div>
+              <div class="field">
+                <label for="time">Preferred time <span class="req" aria-hidden="true">*</span></label>
+                <select id="time" name="time" required aria-describedby="time-error" data-time-select>
+                  <option value="">Choose a time</option>
+                </select>
+                <p class="field__error" id="time-error" data-error-for="time"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend class="fieldset__legend">Anything else</legend>
+            <div class="field">
+              <label for="message">Additional message</label>
+              <textarea id="message" name="message" rows="4" maxlength="1000" aria-describedby="message-hint"
+                placeholder="Outfits, ideas, who is coming, frame sizes you are considering…"></textarea>
+              <p class="field__hint" id="message-hint"><span data-char-count>0</span> / 1000 characters</p>
+            </div>
+            <div class="field field--narrow">
+              <label for="promoCode">Promo code <span class="optional">(optional)</span></label>
+              <input id="promoCode" name="promoCode" type="text" maxlength="30" autocomplete="off" autocapitalize="off"
+                spellcheck="false" aria-describedby="promo-hint promoCode-error promoCode-ok">
+              <p class="field__hint" id="promo-hint">Have a code? Enter it here. The end-of-year discount is applied
+                automatically and doesn't need a code.</p>
+              <p class="field__error" id="promoCode-error" data-error-for="promoCode"></p>
+              <p class="field__success" id="promoCode-ok" data-success-for="promoCode" aria-live="polite"></p>
+            </div>
+          </fieldset>
+
+          <!-- Honeypot: hidden from people, often filled in by spam bots -->
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-submit">
+            <div class="form-total" data-form-total hidden>
+              <span class="form-total__label">Total</span>
+              <span class="form-total__value" data-form-total-value></span>
+            </div>
+            <button class="btn btn--dark btn--block" type="submit" data-submit>
+              <span class="btn__spinner" aria-hidden="true"></span>
+              <span data-submit-label>Send booking request</span>
+            </button>
+            <p class="form-progress" data-form-progress aria-live="polite"></p>
+            <p class="form-privacy">Your details are only used to arrange this session. They are sent to the studio by
+              email and are not stored on this website.</p>
+          </div>
+        </form>
+
+        <aside class="summary" id="summary" aria-labelledby="summary-title">
+          <div class="summary__card">
+            <h2 class="summary__title" id="summary-title">Booking summary</h2>
+            <dl class="summary__rows" aria-live="polite">
+              <div>
+                <dt>Service</dt>
+                <dd data-sum="service">—</dd>
+              </div>
+              <div>
+                <dt>Package</dt>
+                <dd data-sum="package">—</dd>
+              </div>
+              <div>
+                <dt>Original price</dt>
+                <dd data-sum="original">—</dd>
+              </div>
+              <div class="summary__discount" data-sum-discount-row hidden>
+                <dt>Discount (<span data-promo-discount>35%</span>)</dt>
+                <dd data-sum="discount">—</dd>
+              </div>
+              <div class="summary__save" data-sum-save-row hidden>
+                <dt>You save</dt>
+                <dd data-sum="save">—</dd>
+              </div>
+              <div class="summary__code" data-sum-code-row hidden>
+                <dt>Promo code</dt>
+                <dd data-sum="code">—</dd>
+              </div>
+              <div class="summary__total">
+                <dt>Total</dt>
+                <dd data-sum="total">—</dd>
+              </div>
+            </dl>
+            <p class="summary__note" data-sum-note>Choose a service and package to see your price.</p>
+            <div class="summary__help">
+              <p>Questions before booking?</p>
+              <a class="text-link" data-link="whatsapp" href="#">Chat with Solotone on WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--paper-2 pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="display-2" id="pricing-title">Packages &amp; pricing</h2>
+          <p class="section-head__note">All prices in Naira. Quoted services are priced after a short conversation about
+            your plans.</p>
+        </div>
+        <div class="pricing__list" data-pricing-overview></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="total-bar" data-total-bar hidden>
+    <p class="total-bar__text"><span class="total-bar__label">Total</span> <span data-total-bar-value>—</span></p>
+    <a class="total-bar__link" href="#summary">View summary</a>
+  </div>
+
+  <!-- Success modal -->
+  <dialog class="modal" data-modal="success" aria-labelledby="success-title">
+    <div class="modal__inner">
+      <p class="modal__mark" aria-hidden="true">_</p>
+      <h2 class="modal__title" id="success-title">Booking request received</h2>
+      <p class="modal__lead">Thank you, <span data-success="name"></span>.</p>
+      <p>Your booking request has been received.</p>
+      <dl class="modal__details">
+        <div>
+          <dt>Booking reference</dt>
+          <dd class="modal__ref" data-success="reference"></dd>
+        </div>
+        <div>
+          <dt>Service</dt>
+          <dd data-success="service"></dd>
+        </div>
+        <div>
+          <dt>Package</dt>
+          <dd data-success="package"></dd>
+        </div>
+        <div>
+          <dt>Date</dt>
+          <dd data-success="date"></dd>
+        </div>
+        <div>
+          <dt>Time</dt>
+          <dd data-success="time"></dd>
+        </div>
+        <div>
+          <dt>Price</dt>
+          <dd data-success="price"></dd>
+        </div>
+      </dl>
+      <p class="modal__message">A confirmation email has been sent to your email address. Solotone_photographie will
+        contact you shortly.</p>
+      <div class="btn-row">
+        <a class="btn btn--dark" href="index.html">Return home</a>
+        <button class="btn btn--outline" type="button" data-modal-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Error modal (email delivery problem) -->
+  <dialog class="modal modal--error" data-modal="error" aria-labelledby="error-title">
+    <div class="modal__inner">
+      <h2 class="modal__title" id="error-title" data-error-title>We couldn't complete the email confirmation</h2>
+      <p data-error-message></p>
+      <dl class="modal__details">
+        <div>
+          <dt>Booking reference</dt>
+          <dd class="modal__ref" data-error-ref></dd>
+        </div>
+      </dl>
+      <p class="modal__small">Quote this reference when you contact the studio.</p>
+      <div class="btn-row">
+        <a class="btn btn--dark" data-link="phone" href="#">Call studio</a>
+        <a class="btn btn--outline" data-error-whatsapp href="#" target="_blank" rel="noopener">WhatsApp studio</a>
+        <button class="btn btn--text" type="button" data-modal-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container site-footer__top">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Solotone<span class="brand__rule">_</span>photographie</p>
+        <p class="site-footer__line">Photography that preserves moments, personalities and brands.</p>
+        <a class="btn btn--light btn--small" href="booking.html">Book a shoot</a>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Footer">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__heading">Services</h2>
+        <ul>
+          <li><a href="index.html#family">Family portraits</a></li>
+          <li><a href="index.html#ishoot">ISHOOT</a></li>
+          <li><a href="index.html#corporate">Corporate &amp; conferences</a></li>
+          <li><a href="index.html#outdoor">Outdoor</a></li>
+          <li><a href="index.html#birthday">Birthday</a></li>
+          <li><a href="index.html#model">Model / editorial</a></li>
+          <li><a href="index.html#lifestyle">Lifestyle</a></li>
+          <li><a href="index.html#frames">Frames</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h2 class="site-footer__heading">Contact</h2>
+        <ul class="site-footer__contact">
+          <li><a data-link="email" href="#"><span data-config="email">[STUDIO EMAIL]</span></a></li>
+          <li><a data-link="phone" href="#"><span data-config="phone">[STUDIO PHONE]</span></a></li>
+          <li><span data-config="address">[STUDIO ADDRESS]</span></li>
+          <li><span data-config="businessHours">[BUSINESS HOURS]</span></li>
+        </ul>
+        <ul class="social" aria-label="Social media">
+          <li><a class="social__link" data-link="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.3" cy="6.7" r="1" class="fill" />
+              </svg></a></li>
+          <li><a class="social__link" data-link="facebook" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path
+                  d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8.9v3h2.6V21" />
+              </svg></a></li>
+          <li><a class="social__link" data-link="tiktok" href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
+                <path d="M14 3c.4 2.6 2.2 4.4 5 4.6" />
+              </svg></a></li>
+          <li><a class="social__link" data-link="whatsapp" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M4 20l1.2-3.9A8 8 0 1 1 8 19z" />
+                <path
+                  d="M9.2 8.6c.2-.4.5-.4.8-.4l.6.1.9 2.1-.6.8c.5 1 1.3 1.8 2.3 2.3l.8-.6 2.1.9v.6c0 .3-.2.7-.5.9-.6.4-1.6.6-3-.1a8 8 0 0 1-3.5-3.5c-.6-1.4-.4-2.4-.1-3.1z"
+                  class="fill" />
+              </svg></a></li>
+          <li><a class="social__link" data-link="email" href="#" aria-label="Email"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <rect x="3" y="5.5" width="18" height="13" rx="1.5" />
+                <path d="M3.5 6.5l8.5 6.5 8.5-6.5" />
+              </svg></a></li>
+          <li><a class="social__link" data-link="phone" href="#" aria-label="Phone"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path
+                  d="M6.6 3.5l2.6.4 1.2 4-1.9 1.4a11 11 0 0 0 5.2 5.2l1.4-1.9 4 1.2.4 2.6c0 1-.9 2.1-2 2.1A15.5 15.5 0 0 1 4.5 5.5c0-1.1 1.1-2 2.1-2z" />
+              </svg></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Solotone_photographie. All rights reserved.</p>
+      <a class="site-footer__top-link" href="#main">Back to top</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <script src="config/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer
+    crossorigin="anonymous"></script>
+  <script src="js/email.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</body>
+
+</html>
