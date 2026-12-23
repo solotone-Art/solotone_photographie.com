@@ -413,7 +413,7 @@ body:not(.page-index) { padding-top: var(--header-h); }
 }
 .index-list__name {
   font-family: var(--f-display);
-  font-size: clamp(0.7rem, 1.2rem + 2.0vw, 2.3rem);
+  font-size: clamp(0.6rem, 1.2rem + 2.0vw, 2.2rem);
   line-height: 1.05;
   transition: color var(--dur) var(--ease), transform 0.5s var(--ease);
 }
